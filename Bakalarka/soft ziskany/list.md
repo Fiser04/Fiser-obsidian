@@ -8,7 +8,7 @@
 		- aktualni ubuntu
 - architektura pocitacu
 	- deeds (https://www.digitalelectronicsdeeds.com/downloads.html)
-	- notepad++
+	- notepad++ *!muzu nahradit bud kate, nebo notepadqq*
 	- vscode
 	- git
 	- python 3.13

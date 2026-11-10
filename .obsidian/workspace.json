@@ -11,14 +11,12 @@
             "id": "614b4eb124f79f89",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "pdf",
               "state": {
-                "aFile": "3.1/Databaze (tmavy rezim)/03 - NoSql.md",
-                "bFile": "3.1/Databaze (tmavy rezim)/03 - NoSql.md",
-                "aRef": ""
+                "file": "Bakalarka/soft ziskany/Analyza-instalace-software_formalni.pdf"
               },
-              "icon": "diff",
-              "title": "Diff: 03 - NoSql  (Working Tree)"
+              "icon": "lucide-file-text",
+              "title": "Analyza-instalace-software_formalni"
             }
           }
         ]
@@ -198,6 +196,11 @@
   },
   "active": "614b4eb124f79f89",
   "lastOpenFiles": [
+    "3.1/arch/06 - neuronky.md",
+    "Bakalarka/soft ziskany/list.md",
+    "3.1/arch/02 -.md",
+    "Bakalarka/soft ziskany/Analyza-instalace-software_formalni.pdf",
+    "Bakalarka/soft ziskany/Analyza-instalace-software_interni.pdf",
     "3.1/Databaze (tmavy rezim)/03 - NoSql.md",
     "3.1/Databaze (tmavy rezim)/04 - Object database.md",
     "3.1/Databaze (tmavy rezim)/02 - SQL.md",
@@ -227,9 +230,6 @@
     "1.2/Site/6 - 2.5.2025.md",
     "1.2/Site/Poznámky na zápočet.md",
     "1.2/Site/random.md",
-    "2.1/Architektura aplikaci/Zkouska.md",
-    "2.1/Architektura aplikaci/Zakonceni.md",
-    "2.1/Architektura aplikaci/10 - clean architecture.md",
     "2.2/C-Sharp/Pasted image 20260305083543.png",
     "2.2/C-Sharp/Pasted image 20260305083531.png"
   ]

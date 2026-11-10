@@ -1,0 +1,101 @@
+﻿id;nazev;kategorie;vyrobce;cena;mena;sklad_ks;hodnoceni;zaruka_mesicu;popis
+P001;Myš Basic;Myši;Pixelio;199.00;CZK;12;3.6;24;Optický snímač a připojení USB.
+P002;Myš Silent;Myši;Pixelio;249.00;CZK;19;3.7;24;"Tichá tlačítka; vhodná do sdílené kanceláře."
+P003;Myš Travel;Myši;Pixelio;299.00;CZK;26;3.8;24;"Model ""Travel"" pro práci na cestách."
+P004;Myš Ergo;Myši;Pixelio;349.00;CZK;33;3.9;24;Optický snímač a připojení USB.
+P005;Myš Compact;Myši;Pixelio;399.00;CZK;0;4.0;24;Optický snímač a připojení USB.
+P006;Myš Office;Myši;Pixelio;449.00;CZK;47;4.1;24;Optický snímač a připojení USB.
+P007;Myš Pro;Myši;Pixelio;499.00;CZK;8;4.2;24;Optický snímač a připojení USB.
+P008;Myš Vertical;Myši;Pixelio;549.00;CZK;15;4.3;24;Optický snímač a připojení USB.
+P009;Myš Gaming;Myši;Pixelio;599.00;CZK;22;4.4;24;Optický snímač a připojení USB.
+P010;Myš Precision;Myši;Pixelio;649.00;CZK;0;4.5;24;Optický snímač a připojení USB.
+P011;Klávesnice Basic;Klávesnice;Keyora;399.00;CZK;36;4.6;24;České rozložení a připojení USB.
+P012;Klávesnice Slim;Klávesnice;Keyora;499.00;CZK;43;4.7;24;České rozložení a připojení USB.
+P013;Klávesnice Silent;Klávesnice;Keyora;599.00;CZK;50;4.8;24;České rozložení a připojení USB.
+P014;Klávesnice Office;Klávesnice;Keyora;699.00;CZK;11;4.9;24;České rozložení a připojení USB.
+P015;Klávesnice Compact;Klávesnice;Keyora;799.00;CZK;0;5.0;24;České rozložení a připojení USB.
+P016;Klávesnice Wireless;Klávesnice;Keyora;899.00;CZK;25;3.5;24;České rozložení a připojení USB.
+P017;Klávesnice Mechanical;Klávesnice;Keyora;999.00;CZK;32;3.6;24;České rozložení a připojení USB.
+P018;Klávesnice Gaming;Klávesnice;Keyora;1099.00;CZK;39;3.7;24;České rozložení a připojení USB.
+P019;Klávesnice Ergo;Klávesnice;Keyora;1199.00;CZK;46;3.8;24;České rozložení a připojení USB.
+P020;Klávesnice Pro;Klávesnice;Keyora;1299.00;CZK;0;3.9;24;České rozložení a připojení USB.
+P021;Monitor 22 Basic;Monitory;Visora;2499.00;CZK;14;4.0;24;IPS panel a vstup HDMI.
+P022;Monitor 24 Office;Monitory;Visora;2999.00;CZK;21;4.1;24;IPS panel a vstup HDMI.
+P023;Monitor 24 Slim;Monitory;Visora;3499.00;CZK;28;4.2;24;IPS panel a vstup HDMI.
+P024;Monitor 24 Pro;Monitory;Visora;3999.00;CZK;35;4.3;24;IPS panel a vstup HDMI.
+P025;Monitor 27 Office;Monitory;Visora;4499.00;CZK;0;4.4;24;IPS panel a vstup HDMI.
+P026;Monitor 27 QHD;Monitory;Visora;4999.00;CZK;49;4.5;24;IPS panel a vstup HDMI.
+P027;Monitor 27 Gaming;Monitory;Visora;5499.00;CZK;10;4.6;24;IPS panel a vstup HDMI.
+P028;Monitor 28 UHD;Monitory;Visora;5999.00;CZK;17;4.7;24;IPS panel a vstup HDMI.
+P029;Monitor 32 QHD;Monitory;Visora;6499.00;CZK;24;4.8;24;IPS panel a vstup HDMI.
+P030;Monitor 32 UHD;Monitory;Visora;6999.00;CZK;0;4.9;24;IPS panel a vstup HDMI.
+P031;Sluchátka Basic;Sluchátka;Soniva;299.00;CZK;38;5.0;24;Nastavitelný most a měkké náušníky.
+P032;Sluchátka Light;Sluchátka;Soniva;399.00;CZK;45;3.5;24;Nastavitelný most a měkké náušníky.
+P033;Sluchátka Office;Sluchátka;Soniva;499.00;CZK;6;3.6;24;Nastavitelný most a měkké náušníky.
+P034;Sluchátka Talk;Sluchátka;Soniva;599.00;CZK;13;3.7;24;Nastavitelný most a měkké náušníky.
+P035;Sluchátka Music;Sluchátka;Soniva;699.00;CZK;0;3.8;24;Nastavitelný most a měkké náušníky.
+P036;Sluchátka Studio;Sluchátka;Soniva;799.00;CZK;27;3.9;24;Nastavitelný most a měkké náušníky.
+P037;Sluchátka Gaming;Sluchátka;Soniva;899.00;CZK;34;4.0;24;Nastavitelný most a měkké náušníky.
+P038;Sluchátka Wireless;Sluchátka;Soniva;999.00;CZK;41;4.1;24;Nastavitelný most a měkké náušníky.
+P039;Sluchátka ANC;Sluchátka;Soniva;1099.00;CZK;48;4.2;24;Nastavitelný most a měkké náušníky.
+P040;Sluchátka Pro;Sluchátka;Soniva;1199.00;CZK;0;4.3;24;Nastavitelný most a měkké náušníky.
+P041;Webkamera Basic;Webkamery;Camora;499.00;CZK;16;4.4;24;Vestavěný mikrofon a připojení USB.
+P042;Webkamera HD;Webkamery;Camora;649.00;CZK;23;4.5;24;Vestavěný mikrofon a připojení USB.
+P043;Webkamera Office;Webkamery;Camora;799.00;CZK;30;4.6;24;Vestavěný mikrofon a připojení USB.
+P044;Webkamera Full HD;Webkamery;Camora;949.00;CZK;37;4.7;24;Vestavěný mikrofon a připojení USB.
+P045;Webkamera Wide;Webkamery;Camora;1099.00;CZK;0;4.8;24;Vestavěný mikrofon a připojení USB.
+P046;Webkamera Stream;Webkamery;Camora;1249.00;CZK;5;4.9;24;Vestavěný mikrofon a připojení USB.
+P047;Webkamera Autofocus;Webkamery;Camora;1399.00;CZK;12;5.0;24;Vestavěný mikrofon a připojení USB.
+P048;Webkamera Pro;Webkamery;Camora;1549.00;CZK;19;3.5;24;Vestavěný mikrofon a připojení USB.
+P049;Webkamera QHD;Webkamery;Camora;1699.00;CZK;26;3.6;24;Vestavěný mikrofon a připojení USB.
+P050;Webkamera UHD;Webkamery;Camora;1849.00;CZK;0;3.7;24;Vestavěný mikrofon a připojení USB.
+P051;Flash disk 32 GB;Úložiště;Datelio;199.00;CZK;40;3.8;36;Přenosné úložiště s rozhraním USB.
+P052;Flash disk 64 GB;Úložiště;Datelio;399.00;CZK;47;3.9;36;Přenosné úložiště s rozhraním USB.
+P053;Flash disk 128 GB;Úložiště;Datelio;599.00;CZK;8;4.0;36;Přenosné úložiště s rozhraním USB.
+P054;Flash disk 256 GB;Úložiště;Datelio;799.00;CZK;15;4.1;36;Přenosné úložiště s rozhraním USB.
+P055;SSD externí 250 GB;Úložiště;Datelio;999.00;CZK;0;4.2;36;Přenosné úložiště s rozhraním USB.
+P056;SSD externí 500 GB;Úložiště;Datelio;1199.00;CZK;29;4.3;36;Přenosné úložiště s rozhraním USB.
+P057;SSD externí 1 TB;Úložiště;Datelio;1399.00;CZK;36;4.4;36;Přenosné úložiště s rozhraním USB.
+P058;SSD externí 2 TB;Úložiště;Datelio;1599.00;CZK;43;4.5;36;Přenosné úložiště s rozhraním USB.
+P059;HDD externí 2 TB;Úložiště;Datelio;1799.00;CZK;50;4.6;36;Přenosné úložiště s rozhraním USB.
+P060;HDD externí 4 TB;Úložiště;Datelio;1999.00;CZK;0;4.7;36;Přenosné úložiště s rozhraním USB.
+P061;Wi-Fi adaptér Basic;Síťové prvky;Netivo;299.00;CZK;18;4.8;24;Vybavení pro domácí a školní sítě.
+P062;Wi-Fi adaptér Dual;Síťové prvky;Netivo;499.00;CZK;25;4.9;24;Vybavení pro domácí a školní sítě.
+P063;Síťový adaptér USB;Síťové prvky;Netivo;699.00;CZK;32;5.0;24;Vybavení pro domácí a školní sítě.
+P064;Switch 5 portů;Síťové prvky;Netivo;899.00;CZK;39;3.5;24;Vybavení pro domácí a školní sítě.
+P065;Switch 8 portů;Síťové prvky;Netivo;1099.00;CZK;0;3.6;24;Vybavení pro domácí a školní sítě.
+P066;Router Basic;Síťové prvky;Netivo;1299.00;CZK;7;3.7;24;Vybavení pro domácí a školní sítě.
+P067;Router Dual;Síťové prvky;Netivo;1499.00;CZK;14;3.8;24;Vybavení pro domácí a školní sítě.
+P068;Router Mesh;Síťové prvky;Netivo;1699.00;CZK;21;3.9;24;Vybavení pro domácí a školní sítě.
+P069;Access point Office;Síťové prvky;Netivo;1899.00;CZK;28;4.0;24;Vybavení pro domácí a školní sítě.
+P070;Access point Pro;Síťové prvky;Netivo;2099.00;CZK;0;4.1;24;Vybavení pro domácí a školní sítě.
+P071;Kabel USB-A 1 m;Kabely a redukce;Byte & Co;99.00;CZK;42;4.2;24;Kabel nebo redukce pro běžné propojení.
+P072;Kabel USB-C 1 m;Kabely a redukce;Byte & Co;149.00;CZK;49;4.3;24;Kabel nebo redukce pro běžné propojení.
+P073;Kabel USB-C 2 m;Kabely a redukce;Byte & Co;199.00;CZK;10;4.4;24;Kabel nebo redukce pro běžné propojení.
+P074;Kabel HDMI 1 m;Kabely a redukce;Byte & Co;249.00;CZK;17;4.5;24;Kabel nebo redukce pro běžné propojení.
+P075;Kabel HDMI 2 m;Kabely a redukce;Byte & Co;299.00;CZK;0;4.6;24;Kabel nebo redukce pro běžné propojení.
+P076;Kabel DisplayPort 2 m;Kabely a redukce;Byte & Co;349.00;CZK;31;4.7;24;Kabel nebo redukce pro běžné propojení.
+P077;Kabel Ethernet 3 m;Kabely a redukce;Byte & Co;399.00;CZK;38;4.8;24;Kabel nebo redukce pro běžné propojení.
+P078;Redukce USB-C na USB-A;Kabely a redukce;Byte & Co;449.00;CZK;45;4.9;24;Kabel nebo redukce pro běžné propojení.
+P079;Redukce USB-C na HDMI;Kabely a redukce;Byte & Co;499.00;CZK;6;5.0;24;Kabel nebo redukce pro běžné propojení.
+P080;Rozbočovač USB-C;Kabely a redukce;Byte & Co;549.00;CZK;0;3.5;24;Kabel nebo redukce pro běžné propojení.
+P081;Nabíječka USB 12 W;Napájení;Voltio;249.00;CZK;20;3.6;24;Napájecí příslušenství pro elektroniku.
+P082;Nabíječka USB-C 20 W;Napájení;Voltio;349.00;CZK;27;3.7;24;Napájecí příslušenství pro elektroniku.
+P083;Nabíječka USB-C 30 W;Napájení;Voltio;449.00;CZK;34;3.8;24;Napájecí příslušenství pro elektroniku.
+P084;Nabíječka USB-C 45 W;Napájení;Voltio;549.00;CZK;41;3.9;24;Napájecí příslušenství pro elektroniku.
+P085;Nabíječka USB-C 65 W;Napájení;Voltio;649.00;CZK;0;4.0;24;Napájecí příslušenství pro elektroniku.
+P086;Nabíječka USB-C 100 W;Napájení;Voltio;749.00;CZK;9;4.1;24;Napájecí příslušenství pro elektroniku.
+P087;Powerbanka 5000 mAh;Napájení;Voltio;849.00;CZK;16;4.2;24;Napájecí příslušenství pro elektroniku.
+P088;Powerbanka 10000 mAh;Napájení;Voltio;949.00;CZK;23;4.3;24;Napájecí příslušenství pro elektroniku.
+P089;Powerbanka 20000 mAh;Napájení;Voltio;1049.00;CZK;30;4.4;24;Napájecí příslušenství pro elektroniku.
+P090;Napájecí adaptér 90 W;Napájení;Voltio;1149.00;CZK;0;4.5;24;Napájecí příslušenství pro elektroniku.
+P091;Podložka pod myš;Příslušenství;Deskora;149.00;CZK;44;4.6;24;Doplněk pro pohodlnější pracovní místo.
+P092;Podložka pod klávesnici;Příslušenství;Deskora;249.00;CZK;5;4.7;24;Doplněk pro pohodlnější pracovní místo.
+P093;Držák telefonu;Příslušenství;Deskora;349.00;CZK;12;4.8;24;Doplněk pro pohodlnější pracovní místo.
+P094;Stojan na tablet;Příslušenství;Deskora;449.00;CZK;19;4.9;24;Doplněk pro pohodlnější pracovní místo.
+P095;Stojan na notebook;Příslušenství;Deskora;549.00;CZK;0;5.0;24;Doplněk pro pohodlnější pracovní místo.
+P096;Chladicí podložka;Příslušenství;Deskora;649.00;CZK;33;3.5;24;Doplněk pro pohodlnější pracovní místo.
+P097;Organizér kabelů;Příslušenství;Deskora;749.00;CZK;40;3.6;24;Doplněk pro pohodlnější pracovní místo.
+P098;Pouzdro na notebook;Příslušenství;Deskora;849.00;CZK;47;3.7;24;Doplněk pro pohodlnější pracovní místo.
+P099;Brašna na notebook;Příslušenství;Deskora;949.00;CZK;8;3.8;24;Doplněk pro pohodlnější pracovní místo.
+P100;Batoh na notebook;Příslušenství;Deskora;1049.00;CZK;0;3.9;24;Doplněk pro pohodlnější pracovní místo.

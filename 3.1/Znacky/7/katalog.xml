@@ -1,0 +1,1103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<katalog>
+  <produkt id="P001">
+    <nazev>Myš Basic</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>12</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P002">
+    <nazev>Myš Silent</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>249.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>19</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Tichá tlačítka; vhodná do sdílené kanceláře.</popis>
+  </produkt>
+  <produkt id="P003">
+    <nazev>Myš Travel</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>26</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Model "Travel" pro práci na cestách.</popis>
+  </produkt>
+  <produkt id="P004">
+    <nazev>Myš Ergo</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>349.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>33</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P005">
+    <nazev>Myš Compact</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P006">
+    <nazev>Myš Office</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>449.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>47</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P007">
+    <nazev>Myš Pro</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>8</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P008">
+    <nazev>Myš Vertical</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>549.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>15</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P009">
+    <nazev>Myš Gaming</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>599.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>22</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P010">
+    <nazev>Myš Precision</nazev>
+    <kategorie>Myši</kategorie>
+    <vyrobce>Pixelio</vyrobce>
+    <cena>649.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Optický snímač a připojení USB.</popis>
+  </produkt>
+  <produkt id="P011">
+    <nazev>Klávesnice Basic</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>36</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P012">
+    <nazev>Klávesnice Slim</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>43</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P013">
+    <nazev>Klávesnice Silent</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>599.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>50</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P014">
+    <nazev>Klávesnice Office</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>699.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>11</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P015">
+    <nazev>Klávesnice Compact</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>799.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P016">
+    <nazev>Klávesnice Wireless</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>899.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>25</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P017">
+    <nazev>Klávesnice Mechanical</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>32</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P018">
+    <nazev>Klávesnice Gaming</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>1099.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>39</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P019">
+    <nazev>Klávesnice Ergo</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>1199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>46</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P020">
+    <nazev>Klávesnice Pro</nazev>
+    <kategorie>Klávesnice</kategorie>
+    <vyrobce>Keyora</vyrobce>
+    <cena>1299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>České rozložení a připojení USB.</popis>
+  </produkt>
+  <produkt id="P021">
+    <nazev>Monitor 22 Basic</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>2499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>14</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P022">
+    <nazev>Monitor 24 Office</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>2999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>21</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P023">
+    <nazev>Monitor 24 Slim</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>3499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>28</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P024">
+    <nazev>Monitor 24 Pro</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>3999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>35</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P025">
+    <nazev>Monitor 27 Office</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>4499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P026">
+    <nazev>Monitor 27 QHD</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>4999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>49</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P027">
+    <nazev>Monitor 27 Gaming</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>5499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>10</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P028">
+    <nazev>Monitor 28 UHD</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>5999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>17</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P029">
+    <nazev>Monitor 32 QHD</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>6499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>24</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P030">
+    <nazev>Monitor 32 UHD</nazev>
+    <kategorie>Monitory</kategorie>
+    <vyrobce>Visora</vyrobce>
+    <cena>6999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>IPS panel a vstup HDMI.</popis>
+  </produkt>
+  <produkt id="P031">
+    <nazev>Sluchátka Basic</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>38</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P032">
+    <nazev>Sluchátka Light</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>45</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P033">
+    <nazev>Sluchátka Office</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>6</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P034">
+    <nazev>Sluchátka Talk</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>599.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>13</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P035">
+    <nazev>Sluchátka Music</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>699.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P036">
+    <nazev>Sluchátka Studio</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>799.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>27</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P037">
+    <nazev>Sluchátka Gaming</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>899.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>34</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P038">
+    <nazev>Sluchátka Wireless</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>41</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P039">
+    <nazev>Sluchátka ANC</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>1099.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>48</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P040">
+    <nazev>Sluchátka Pro</nazev>
+    <kategorie>Sluchátka</kategorie>
+    <vyrobce>Soniva</vyrobce>
+    <cena>1199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Nastavitelný most a měkké náušníky.</popis>
+  </produkt>
+  <produkt id="P041">
+    <nazev>Webkamera Basic</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>16</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P042">
+    <nazev>Webkamera HD</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>649.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>23</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P043">
+    <nazev>Webkamera Office</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>799.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>30</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P044">
+    <nazev>Webkamera Full HD</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>949.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>37</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P045">
+    <nazev>Webkamera Wide</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1099.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P046">
+    <nazev>Webkamera Stream</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1249.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>5</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P047">
+    <nazev>Webkamera Autofocus</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>12</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P048">
+    <nazev>Webkamera Pro</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1549.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>19</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P049">
+    <nazev>Webkamera QHD</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1699.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>26</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P050">
+    <nazev>Webkamera UHD</nazev>
+    <kategorie>Webkamery</kategorie>
+    <vyrobce>Camora</vyrobce>
+    <cena>1849.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vestavěný mikrofon a připojení USB.</popis>
+  </produkt>
+  <produkt id="P051">
+    <nazev>Flash disk 32 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>40</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P052">
+    <nazev>Flash disk 64 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>47</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P053">
+    <nazev>Flash disk 128 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>599.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>8</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P054">
+    <nazev>Flash disk 256 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>799.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>15</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P055">
+    <nazev>SSD externí 250 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P056">
+    <nazev>SSD externí 500 GB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>1199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>29</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P057">
+    <nazev>SSD externí 1 TB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>1399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>36</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P058">
+    <nazev>SSD externí 2 TB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>1599.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>43</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P059">
+    <nazev>HDD externí 2 TB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>1799.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>50</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P060">
+    <nazev>HDD externí 4 TB</nazev>
+    <kategorie>Úložiště</kategorie>
+    <vyrobce>Datelio</vyrobce>
+    <cena>1999.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>36</zaruka_mesicu>
+    <popis>Přenosné úložiště s rozhraním USB.</popis>
+  </produkt>
+  <produkt id="P061">
+    <nazev>Wi-Fi adaptér Basic</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>18</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P062">
+    <nazev>Wi-Fi adaptér Dual</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>25</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P063">
+    <nazev>Síťový adaptér USB</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>699.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>32</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P064">
+    <nazev>Switch 5 portů</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>899.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>39</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P065">
+    <nazev>Switch 8 portů</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>1099.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P066">
+    <nazev>Router Basic</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>1299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>7</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P067">
+    <nazev>Router Dual</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>1499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>14</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P068">
+    <nazev>Router Mesh</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>1699.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>21</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P069">
+    <nazev>Access point Office</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>1899.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>28</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P070">
+    <nazev>Access point Pro</nazev>
+    <kategorie>Síťové prvky</kategorie>
+    <vyrobce>Netivo</vyrobce>
+    <cena>2099.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Vybavení pro domácí a školní sítě.</popis>
+  </produkt>
+  <produkt id="P071">
+    <nazev>Kabel USB-A 1 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>99.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>42</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P072">
+    <nazev>Kabel USB-C 1 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>149.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>49</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P073">
+    <nazev>Kabel USB-C 2 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>199.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>10</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P074">
+    <nazev>Kabel HDMI 1 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>249.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>17</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P075">
+    <nazev>Kabel HDMI 2 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>299.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P076">
+    <nazev>Kabel DisplayPort 2 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>349.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>31</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P077">
+    <nazev>Kabel Ethernet 3 m</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>399.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>38</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P078">
+    <nazev>Redukce USB-C na USB-A</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>449.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>45</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P079">
+    <nazev>Redukce USB-C na HDMI</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>499.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>6</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P080">
+    <nazev>Rozbočovač USB-C</nazev>
+    <kategorie>Kabely a redukce</kategorie>
+    <vyrobce>Byte &amp; Co</vyrobce>
+    <cena>549.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Kabel nebo redukce pro běžné propojení.</popis>
+  </produkt>
+  <produkt id="P081">
+    <nazev>Nabíječka USB 12 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>249.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>20</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P082">
+    <nazev>Nabíječka USB-C 20 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>349.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>27</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P083">
+    <nazev>Nabíječka USB-C 30 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>449.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>34</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P084">
+    <nazev>Nabíječka USB-C 45 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>549.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>41</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P085">
+    <nazev>Nabíječka USB-C 65 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>649.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P086">
+    <nazev>Nabíječka USB-C 100 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>749.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>9</sklad_ks>
+    <hodnoceni>4.1</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P087">
+    <nazev>Powerbanka 5000 mAh</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>849.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>16</sklad_ks>
+    <hodnoceni>4.2</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P088">
+    <nazev>Powerbanka 10000 mAh</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>949.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>23</sklad_ks>
+    <hodnoceni>4.3</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P089">
+    <nazev>Powerbanka 20000 mAh</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>1049.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>30</sklad_ks>
+    <hodnoceni>4.4</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P090">
+    <nazev>Napájecí adaptér 90 W</nazev>
+    <kategorie>Napájení</kategorie>
+    <vyrobce>Voltio</vyrobce>
+    <cena>1149.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>4.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Napájecí příslušenství pro elektroniku.</popis>
+  </produkt>
+  <produkt id="P091">
+    <nazev>Podložka pod myš</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>149.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>44</sklad_ks>
+    <hodnoceni>4.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P092">
+    <nazev>Podložka pod klávesnici</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>249.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>5</sklad_ks>
+    <hodnoceni>4.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P093">
+    <nazev>Držák telefonu</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>349.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>12</sklad_ks>
+    <hodnoceni>4.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P094">
+    <nazev>Stojan na tablet</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>449.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>19</sklad_ks>
+    <hodnoceni>4.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P095">
+    <nazev>Stojan na notebook</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>549.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>5.0</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P096">
+    <nazev>Chladicí podložka</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>649.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>33</sklad_ks>
+    <hodnoceni>3.5</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P097">
+    <nazev>Organizér kabelů</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>749.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>40</sklad_ks>
+    <hodnoceni>3.6</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P098">
+    <nazev>Pouzdro na notebook</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>849.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>47</sklad_ks>
+    <hodnoceni>3.7</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P099">
+    <nazev>Brašna na notebook</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>949.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>8</sklad_ks>
+    <hodnoceni>3.8</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+  <produkt id="P100">
+    <nazev>Batoh na notebook</nazev>
+    <kategorie>Příslušenství</kategorie>
+    <vyrobce>Deskora</vyrobce>
+    <cena>1049.00</cena>
+    <mena>CZK</mena>
+    <sklad_ks>0</sklad_ks>
+    <hodnoceni>3.9</hodnoceni>
+    <zaruka_mesicu>24</zaruka_mesicu>
+    <popis>Doplněk pro pohodlnější pracovní místo.</popis>
+  </produkt>
+</katalog>
