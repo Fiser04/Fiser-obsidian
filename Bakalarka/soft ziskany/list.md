@@ -2,16 +2,18 @@
 	- virtualbox
 		- kali linux nejnovejsi
 		- metasploitable2 (https://sourceforge.net/projects/metasploitable/files/Metasploitable2/)
+		- ## JE v apt
 - bezpecnost
 	- virtualbox
 		- windows 11 pro (iso z webu)
 		- aktualni ubuntu
 - architektura pocitacu
 	- deeds (https://www.digitalelectronicsdeeds.com/downloads.html)
-	- notepad++ *!muzu nahradit bud kate, nebo notepadqq*
 	- vscode
 	- git
-	- python 3.13
+		-  ## JE v apt
+	- python
+		- predinstallovan
 	- github copilot cli
 	- antigravity cli
 	- codex cli
@@ -24,13 +26,17 @@
 	- vscode
 - robotika
 	- https://education.lego.com/en-us/downloads/mindstorms-ev3/software/
-		- na webu neni linux port, takze bud najit alternativu nebo wine a doufat
+		- je chromium verze
+		- chrome://flags/
+		- ![[Pasted image 20261111191936.png]]
 - 3d tisk
 	- prusaslicer
+		- FLATPAK
 	- meshmixer
 		- wine
 - oop1
 	- java jdk 21 lts
+		-  ## JE v apt
 	- netbeans ide
 	- vscode
 	- psdiagram
@@ -43,11 +49,12 @@
 - multimedia
 	- lmstudio
 	- ollama
-	- cuda drivery kdyz nvidie
-	- python 3.12
+	- python
 	- vscode
 	- gimp
+		- FLATPAK
 	- inkscape
+		- FLATPAK
 	- xnview
 	- audacity
 	- ASIO4All driver
@@ -61,9 +68,12 @@
 - site 1 a 2
 	- wireshark
 	- packet tracer
+		- nejde
 	- nmap (zenmap)
+		- APT
 	- tera term
 		- wine
+		- snad putty
 	- virtualbox
 - databaze
 	- mssql server
@@ -75,3 +85,6 @@
 - python
 	- uv
 	- git
+
+- pech
+	- chrome

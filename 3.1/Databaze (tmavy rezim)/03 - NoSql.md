@@ -14,6 +14,7 @@
 		- manualni zmena databaze z aplikace
 			- vice serveru s ruznymy databazemy i daty
 			- *hraju wotko, je malo hracu na eu, tak se pripojim na us, ale mam defakto jinej ucet*
+			- *mam 20 databazi, kazda pro jeden rok, pak si sekretarka vybere jen jinej rok (takze jinou databazi)*
 		- database mirroring
 			- master-slave replication
 				- mam jeden hlavni server a pak z nej kopiruju na ostatni

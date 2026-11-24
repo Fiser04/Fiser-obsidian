@@ -11,12 +11,14 @@
             "id": "614b4eb124f79f89",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Bakalarka/soft ziskany/Analyza-instalace-software_formalni.pdf"
+                "file": "3.1/Znacky/04 - JSON.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Analyza-instalace-software_formalni"
+              "icon": "lucide-file",
+              "title": "04 - JSON"
             }
           }
         ]
@@ -194,42 +196,46 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "614b4eb124f79f89",
+  "active": "f850051f5472ac71",
   "lastOpenFiles": [
+    "3.1/Znacky/produkt.json",
     "3.1/arch/06 - neuronky.md",
+    "3.1/Znacky/04 - JSON.md",
+    "3.1/Databaze (tmavy rezim)/obr/Pasted image 20261112143117.png",
+    "statnice mentioned/DDS_GeyerJakub.pdf",
+    "statnice mentioned/arch 2.md",
+    "3.1/Databaze (tmavy rezim)/obr/Pasted image 20261112160707.png",
     "Bakalarka/soft ziskany/list.md",
-    "3.1/arch/02 -.md",
+    "Bakalarka/soft ziskany/Pasted image 20261111191936.png",
+    "Bakalarka/Napad 1/Napad 1.md",
+    "Bakalarka/Napad 1/Jelinek.md",
+    "Bakalarka/Napad 1/Danca.md",
+    "Bakalarka/Napad 1/Hruby.md",
     "Bakalarka/soft ziskany/Analyza-instalace-software_formalni.pdf",
     "Bakalarka/soft ziskany/Analyza-instalace-software_interni.pdf",
+    "3.1/Databaze (tmavy rezim)/01 - basics.md",
     "3.1/Databaze (tmavy rezim)/03 - NoSql.md",
-    "3.1/Databaze (tmavy rezim)/04 - Object database.md",
+    "3.1/Databaze (tmavy rezim)/00 - Potreby na dokonceni kurzu.md",
     "3.1/Databaze (tmavy rezim)/02 - SQL.md",
+    "1.2/Databaza/otazky ke zkousce.md",
+    "3.1/Databaze (tmavy rezim)/04 - Object database.md",
+    "3.1/arch/02 -.md",
     "1.2/Databaza/Prednasky/1 - 26.2.2025.md",
     "1.2/Databaza/DU/20.2.2025 - DU-1.md",
     "1.2/Databaza/DU/27.2.2025 - DU-2.md",
     "1.2/Databaza/DU/12.3.2025 - DU-4.md",
     "1.2/Databaza/DU/5.3.2025 - DU-3.md",
-    "3.1/Databaze (tmavy rezim)/01 - basics.md",
     "Pasted image 20261001133901.png",
     "1.2/Databaza/Prednasky/3 - 12.3.2025.md",
     "1.2/Databaza/Prednasky/4 - 26.3.2025.md",
     "1.2/Databaza/Prednasky/2 - 5.3.2025.md",
     "1.2/Databaza/Prednasky/9 - 23.4.2025.md",
-    "1.2/Databaza/otazky ke zkousce.md",
     "3.1/Znacky/01 - Uvod.md",
     "3.1/Znacky/data.xml",
     "3.1/Znacky/data_bez_formatu.csv",
     "3.1/Znacky",
-    "3.1/Databaze (tmavy rezim)/00 - Potreby na dokonceni kurzu.md",
-    "2.1/Architektura aplikaci/4 - MVC a MVP architektura.md",
     "3.1/Databaze (tmavy rezim)",
     "3.1",
-    "2.1/Architektura aplikaci/3 - Varianty architektur.md",
-    "2.1/Architektura aplikaci/2 - Typy sluzeb v databazove technologii.md",
-    "1.2/Site/Site - zkouska.md",
-    "1.2/Site/6 - 2.5.2025.md",
-    "1.2/Site/Poznámky na zápočet.md",
-    "1.2/Site/random.md",
     "2.2/C-Sharp/Pasted image 20260305083543.png",
     "2.2/C-Sharp/Pasted image 20260305083531.png"
   ]

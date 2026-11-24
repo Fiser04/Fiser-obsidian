@@ -1,0 +1,12 @@
+{
+  "id": "p001",
+  "nazev": "mys basic",
+  "cena":{
+    "mena": "czk",
+    "castka": 199
+  },
+  "skladem": 12,
+  "active": true,
+  "kanaly":["eshop", "prodejna"],
+  "poznamka":null
+}
