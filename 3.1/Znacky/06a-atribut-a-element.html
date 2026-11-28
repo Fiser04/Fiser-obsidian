@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="cs">
+    <head>
+        <meta charset="utf-8" />
+        <title>Atribut a element při převodu do XML</title>
+    </head>
+    <body>
+        <h1>Atribut a element při převodu do XML</h1>
+        <pre id="vystup"></pre>
+        <script>
+            const zaznam = {
+                products: [
+                    {
+                        id: 1,
+                        name: "Dell XPS 13",
+                        category: "Ultrabook",
+                        price: 24990,
+                        description: {
+                            important:
+                                "Lehky a vykonny ultrabook, vhodny pro cesty.",
+                        },
+                        quantity: 10,
+                        "price-unit": "CZK",
+                        channels: ["Online Store", "Retail Store"],
+                    },
+                    {
+                        id: 2,
+                        name: "Lenovo ThinkPad T14",
+                        category: "Business",
+                        price: 32990,
+                        description: {
+                            important:
+                                "Spolehlivy pracovni notebook s vydrzi baterie az 15 hodin.",
+                        },
+                        quantity: 5,
+                        "price-unit": "CZK",
+                        channels: ["Online Store", "Retail Store"],
+                    },
+                ],
+            };
+            const xml = document.implementation.createDocument(null, "produkt");
+            const uzel = xml.documentElement;
+        </script>
+        <script src="06-atribut-a-element.js"></script>
+        <script>
+            const vystup = document.getElementById("vystup");
+            function formatXml(xmlString) {
+                let formatted = "";
+                let indent = 0;
+                xmlString.split(/>\s*</).forEach((node) => {
+                    if (node.match(/^\/\w/)) indent--;
+                    formatted += "    ".repeat(indent) + "<" + node + ">\n";
+                    if (node.match(/^<?\w[^>]*[^/]$/) && !node.startsWith("?"))
+                        indent++;
+                });
+                return formatted.substring(1, formatted.length - 2);
+            }
+            vystup.textContent = formatXml(
+                new XMLSerializer().serializeToString(xml),
+            );
+        </script>
+    </body>
+</html>

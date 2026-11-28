@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export>
+  <polozka kod=" p001 ">
+    <popis>Myš BASIC</popis>
+    <castka>209</castka>
+    <pocet>3</pocet>
+  </polozka>
+  <polozka kod="P005">
+    <popis>Myš Compact</popis>
+    <castka>399</castka>
+  </polozka>
+  <polozka kod="P071">
+    <popis>Kabel USB-A 1 m</popis>
+    <castka>99</castka>
+    <pocet>8</pocet>
+  </polozka>
+  <polozka kod="P072">
+    <popis>Kabel USB-C 1 m</popis>
+    <castka>149</castka>
+    <pocet>-2</pocet>
+  </polozka>
+</export>

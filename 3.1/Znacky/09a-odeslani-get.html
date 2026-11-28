@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>Odeslání formuláře</title>
+</head>
+<body>
+  <form id="vyrobek" action="09a-odeslani-get.html" method="get">
+    <label for="kod-vyrobku">Kód</label>
+    <input id="kod-vyrobku" name="id" value="P001" required>
+
+    <label for="pocet-kusu">Počet kusů</label>
+    <input id="pocet-kusu" name="sklad_ks" type="number"
+           min="0" step="1" value="12" required>
+
+    <label for="aktivni">Aktivní</label>
+    <input id="aktivni" name="aktivni" type="checkbox" value="ano" checked>
+
+    <button type="submit">Odeslat</button>
+  </form>
+  <pre id="vystup"></pre>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Převod XML na JSON</title>
+</head>
+<body>
+  <main>
+    <h1>Převod výrobku z XML do JSON</h1>
+    <label for="xml">XML výrobku</label><br>
+    <textarea id="xml" rows="15" cols="60"></textarea><br>
+    <button id="prevest" type="button">Převést XML</button>
+    <h2>Výsledek</h2>
+    <pre id="vysledek" aria-live="polite"></pre>
+  </main>
+
+  <script>
+    const vstup = document.querySelector("#xml");
+    const vystup = document.querySelector("#vysledek");
+
+    function celeNezaporne(text, nazevPole) {
+      if (!/^\d+$/.test(text) || !Number.isSafeInteger(Number(text))) {
+        throw new Error(`${nazevPole}: zadejte celé nezáporné číslo.`);
+      }
+
+      return Number(text);
+    }
+
+    document.querySelector("#prevest").addEventListener("click", () => {
+      try {
+        const dokument = new DOMParser().parseFromString(
+          vstup.value,
+          "application/xml"
+        );
+
+        if (dokument.querySelector("parsererror")) {
+          throw new Error("XML má chybu v zápisu.");
+        }
+
+        const koren = dokument.documentElement;
+        if (koren.tagName !== "produkt") {
+          throw new Error("Kořenový element musí být <produkt>.");
+        }
+
+        const id = koren.getAttribute("id") ?? "";
+        const nazev = koren.querySelector(":scope > nazev")
+          ?.textContent.trim() ?? "";
+        const cena = koren.querySelector(":scope > cena");
+        const sklad = koren.querySelector(":scope > sklad_ks");
+        const aktivni = koren.getAttribute("aktivni");
+
+        if (!/^P\d{3}$/.test(id) || !nazev) {
+          throw new Error("Výrobek potřebuje ID ve tvaru P001 a název.");
+        }
+
+        if (!cena || cena.getAttribute("mena") !== "CZK" || !sklad) {
+          throw new Error("Doplňte cenu v CZK a skladovou zásobu.");
+        }
+
+        if (aktivni !== "ano" && aktivni !== "ne") {
+          throw new Error("Atribut aktivni musí mít hodnotu ano nebo ne.");
+        }
+
+        const kanaly = Array.from(
+          koren.querySelectorAll(":scope > kanaly > kanal"),
+          kanal => kanal.textContent.trim()
+        );
+
+        if (kanaly.some(kanal => !["eshop", "prodejna"].includes(kanal))) {
+          throw new Error("Použijte kanály eshop nebo prodejna.");
+        }
+
+        const poznamka = koren.querySelector(":scope > poznamka")
+          ?.textContent.trim() ?? "";
+
+        const produkt = {
+          id,
+          nazev,
+          cena: {
+            castka: celeNezaporne(cena.textContent.trim(), "Cena"),
+            mena: cena.getAttribute("mena")
+          },
+          sklad_ks: celeNezaporne(sklad.textContent.trim(), "Zásoba"),
+          aktivni: aktivni === "ano",
+          kanaly,
+          poznamka: poznamka || null
+        };
+
+        vystup.textContent = JSON.stringify(produkt, null, 2);
+      } catch (chyba) {
+        vystup.textContent = chyba.message;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Dell XPS 13",
+      "category": "Ultrabook",
+      "price": 24990,
+      "description": {
+        "important": "Lehky a vykonny ultrabook, vhodny pro cesty."
+      },
+      "quantity": 10,
+      "price-unit": "CZK",
+      "channels": ["Online Store", "Retail Store"]
+    },
+    {
+      "id": 2,
+      "name": "Lenovo ThinkPad T14",
+      "category": "Business",
+      "price": 32990,
+      "description": {
+        "important": "Spolehlivy pracovni notebook s vydrzi baterie az 15 hodin."
+      },
+      "quantity": 5,
+      "price-unit": "CZK",
+      "channels": ["Online Store", "Retail Store"]
+    }
+  ]
+}

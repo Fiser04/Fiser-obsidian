@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="cs">
+    <head>
+        <meta charset="utf-8" />
+        <title>URL parse</title>
+    </head>
+    <body>
+        <h1>URL parse</h1>
+        <form method="get">
+            <input type="text" name="jmeno" placeholder="Jmeno" />
+            <input type="text" name="prijmeni" placeholder="Prijmeni" />
+            <button type="submit">Odeslat (GET)</button>
+        </form>
+        <p id="vystup"></p>
+        <script>
+            const vystup = document.getElementById("vystup");
+            const query = window.location.search;
+            if (query) {
+                const params = new URLSearchParams(query);
+                const casti = [];
+                for (const [klic, hodnota] of params) {
+                    casti.push(`${klic} = ${hodnota}`);
+                }
+                vystup.textContent = `V URL je: ${query} — ${casti.join(", ")}`;
+            } else {
+                vystup.textContent = "V URL neni nic.";
+            }
+        </script>
+    </body>
+</html>

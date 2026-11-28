@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>Čtení vstupu pomocí DOM</title>
+</head>
+<body>
+  <label for="nazev">Název výrobku</label>
+  <input id="nazev" value="Myš Basic">
+  <button id="zobrazit" type="button">Zobrazit název</button>
+  <p id="vystup"></p>
+
+  <script>
+    const pole = document.getElementById("nazev");
+    const tlacitko = document.getElementById("zobrazit");
+    const vystup = document.getElementById("vystup");
+
+    tlacitko.addEventListener("click", () => {
+      const nazev = pole.value.trim();
+      vystup.textContent = nazev
+        ? "Zadaný název: " + nazev
+        : "Zadejte název výrobku.";
+    });
+  </script>
+</body>
+</html>

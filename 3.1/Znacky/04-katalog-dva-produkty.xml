@@ -1,0 +1,18 @@
+<katalog>
+  <produkt id="P001" aktivni="ano">
+    <nazev>Myš Basic</nazev>
+    <cena mena="CZK">199</cena>
+    <sklad_ks>12</sklad_ks>
+    <kanaly>
+      <kanal>eshop</kanal>
+      <kanal>prodejna</kanal>
+    </kanaly>
+  </produkt>
+  <produkt id="P005" aktivni="ne">
+    <nazev>Myš Compact</nazev>
+    <cena mena="CZK">399</cena>
+    <sklad_ks>0</sklad_ks>
+    <kanaly><kanal>eshop</kanal></kanaly>
+    <poznamka>Čeká na dodání</poznamka>
+  </produkt>
+</katalog>
