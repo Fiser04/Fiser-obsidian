@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sloučení katalogu produktů</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <h1 class="brand">
+            Sloučení produktového katalogu
+            <small>Zdroje SKLAD a VÝDEJNA &rarr; kanonický JSON export</small>
+        </h1>
+        <nav>
+            <a th:href="@{/}" class="active">Přehled produktů</a>
+            <a th:href="@{/report}">Report konfliktů a exportu</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div th:if="${successMessage}" class="alert alert-success" th:text="${successMessage}"></div>
+    <div th:if="${warningMessage}" class="alert alert-warning" th:text="${warningMessage}"></div>
+    <div th:if="${errorMessage}" class="alert alert-danger" th:text="${errorMessage}"></div>
+
+    <div class="toolbar">
+        <div>
+            <strong>Načtený katalog</strong>
+            <span th:if="${lastLoadSummary != null}" class="help-text" style="margin-left: 0.5rem;">
+                (SKLAD: <span th:text="${lastLoadSummary.warehouseFilesLoaded()}">0</span> souborů,
+                VÝDEJNA: <span th:text="${lastLoadSummary.dispensaryFilesLoaded()}">0</span> souborů)
+            </span>
+        </div>
+        <div class="actions">
+            <form th:action="@{/reload}" method="post">
+                <button type="submit" class="btn">Znovu načíst vstupy</button>
+            </form>
+            <a th:href="@{/report}" class="btn">Zobrazit report</a>
+            <form th:action="@{/export}" method="post">
+                <button type="submit" class="btn btn-success">Exportovat JSON</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-label">Celkem produktů</div>
+            <div class="stat-value" th:text="${totalCount}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Připraveno k exportu</div>
+            <div class="stat-value ok" th:text="${exportableCount}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Vyloučeno (vyžaduje opravu)</div>
+            <div class="stat-value err" th:text="${excludedCount}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Záznamy s poznámkou / konfliktem</div>
+            <div class="stat-value warn" th:text="${conflictCount}">0</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Seznam sloučených produktů</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Název</th>
+                    <th class="num">Cena (CZK)</th>
+                    <th class="num">Sklad (ks)</th>
+                    <th class="num">Výdejna (ks)</th>
+                    <th class="num">Celkem (ks)</th>
+                    <th>Původ (cena / zásoba)</th>
+                    <th>Stav a konflikty</th>
+                    <th>Akce</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="p : ${products}"
+                    th:classappend="${!p.exportable} ? 'row-blocked' : (${!p.conflicts.isEmpty()} ? 'row-warning' : '')">
+                    <td><strong th:text="${p.id}">P001</strong></td>
+                    <td>
+                        <div th:text="${p.name != null ? p.name : '—'}">Název</div>
+                        <div th:if="${p.nameConflict}" class="help-text">
+                            Výdejna: <span th:text="${p.dispensaryName}"></span>
+                        </div>
+                    </td>
+                    <td class="num">
+                        <span th:if="${p.priceCzk != null}" th:text="${p.priceCzk.stripTrailingZeros().toPlainString() + ' CZK'}">199 CZK</span>
+                        <span th:if="${p.priceCzk == null}" class="null-val">null</span>
+                        <div th:if="${p.hasUnresolvedPriceConflict()}" class="help-text" style="color: var(--danger-text);">
+                            Výdejna: <span th:text="${p.dispensaryPrice.stripTrailingZeros().toPlainString()}">219</span> CZK
+                        </div>
+                    </td>
+                    <td class="num">
+                        <span th:if="${p.warehouseStock == null}" class="null-val">null</span>
+                        <span th:if="${p.warehouseStock != null}"
+                              th:classappend="${p.warehouseStock < 0} ? 'neg-val' : ''"
+                              th:text="${p.warehouseStock}">12</span>
+                    </td>
+                    <td class="num">
+                        <span th:if="${p.dispensaryStock == null}" class="null-val">null</span>
+                        <span th:if="${p.dispensaryStock != null}"
+                              th:classappend="${p.dispensaryStock < 0} ? 'neg-val' : ''"
+                              th:text="${p.dispensaryStock}">3</span>
+                    </td>
+                    <td class="num">
+                        <span th:if="${p.totalStock == null}" class="null-val">null</span>
+                        <strong th:if="${p.totalStock != null}" th:text="${p.totalStock}">15</strong>
+                    </td>
+                    <td>
+                        <div><span class="badge badge-neutral" th:text="${p.priceProvenance != null ? p.priceProvenance : '—'}">SKLAD</span></div>
+                        <div style="margin-top: 0.25rem;"><span class="badge badge-neutral" th:text="${p.stockProvenance != null ? p.stockProvenance : '—'}">SKLAD</span></div>
+                    </td>
+                    <td>
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.3rem;">
+                            <span th:if="${p.exportable}" class="badge badge-ok">Připraveno k exportu</span>
+                            <span th:if="${!p.exportable}" class="badge badge-danger">Vyloučeno z exportu</span>
+                            <span th:if="${p.hasUnresolvedDuplicate()}" class="badge badge-danger">Duplicita</span>
+                            <span th:if="${p.hasNegativeStock()}" class="badge badge-danger">Záporná zásoba</span>
+                            <span th:if="${p.hasUnresolvedPriceConflict()}" class="badge badge-warning">Cenový konflikt</span>
+                            <span th:if="${p.nameConflict}" class="badge badge-warning">Konflikt názvu</span>
+                        </div>
+                        <ul th:if="${!p.conflicts.isEmpty()}" class="conflict-list">
+                            <li th:each="c : ${p.conflicts}" th:text="${c}"></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <a th:href="@{/products/{id}/correct(id=${p.id})}" class="btn btn-primary btn-sm">Opravit</a>
+                    </td>
+                </tr>
+                <tr th:if="${#lists.isEmpty(products)}">
+                    <td colspan="9" class="null-val">Nebyly načteny žádné produkty.</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+</body>
+</html>

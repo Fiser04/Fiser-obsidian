@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Výsledek exportu</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <h1 class="brand">
+            Výsledek exportu katalogu
+            <small>Kanonický JSON výstup a validace</small>
+        </h1>
+        <nav>
+            <a th:href="@{/}">Přehled produktů</a>
+            <a th:href="@{/report}">Report konfliktů a exportu</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="alert alert-success">
+        Export dokončen a zpětně ověřen (platný JSON a unikátní ID).
+    </div>
+
+    <div class="card">
+        <h2>Souhrn exportu</h2>
+        <p>
+            <strong>Výstupní soubor:</strong>
+            <code th:text="${exportResult.outputPath()}">data/output/export.json</code>
+        </p>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Exportováno záznamů</div>
+                <div class="stat-value ok" th:text="${exportResult.exportedCount()}">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Vyloučeno záznamů</div>
+                <div class="stat-value err" th:text="${exportResult.excludedCount()}">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Zpětná validace JSON</div>
+                <div class="stat-value ok" th:text="${exportResult.validated() ? 'OK' : 'CHYBA'}">OK</div>
+            </div>
+        </div>
+
+        <div th:if="${!#maps.isEmpty(exportResult.excludedReasons())}">
+            <h3>Vyloučené záznamy</h3>
+            <table>
+                <thead>
+                <tr>
+                    <th>ID produktu</th>
+                    <th>Důvody vyloučení</th>
+                    <th>Akce</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="entry : ${exportResult.excludedReasons()}" class="row-blocked">
+                    <td><strong th:text="${entry.key}">P001</strong></td>
+                    <td>
+                        <ul class="conflict-list" style="margin-top: 0;">
+                            <li th:each="reason : ${entry.value}" th:text="${reason}"></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <a th:href="@{/products/{id}/correct(id=${entry.key})}" class="btn btn-primary btn-sm">Opravit</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="actions" style="margin-top: 1.25rem;">
+            <a th:href="@{/}" class="btn btn-primary">Zpět na přehled produktů</a>
+            <a th:href="@{/report}" class="btn">Přejít na report</a>
+        </div>
+    </div>
+</main>
+</body>
+</html>

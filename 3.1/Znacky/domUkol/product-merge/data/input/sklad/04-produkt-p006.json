@@ -1,0 +1,12 @@
+{
+  "id": "P006",
+  "nazev": "Klávesnice Office",
+  "cena": {
+    "castka": 499,
+    "mena": "CZK"
+  },
+  "sklad_ks": 8,
+  "aktivni": true,
+  "kanaly": ["eshop", "prodejna"],
+  "poznamka": "Pouze ve skladu"
+}

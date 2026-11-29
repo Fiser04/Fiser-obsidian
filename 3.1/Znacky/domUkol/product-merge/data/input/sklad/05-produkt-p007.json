@@ -1,0 +1,12 @@
+{
+  "id": "P007",
+  "nazev": "Podložka pod myš",
+  "cena": {
+    "castka": 149,
+    "mena": "CZK"
+  },
+  "sklad_ks": -4,
+  "aktivni": true,
+  "kanaly": ["prodejna"],
+  "poznamka": "Chyba inventury"
+}

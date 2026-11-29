@@ -1,0 +1,12 @@
+{
+  "id": "P001",
+  "nazev": "Myš Basic",
+  "cena": {
+    "castka": 199,
+    "mena": "CZK"
+  },
+  "sklad_ks": 12,
+  "aktivni": true,
+  "kanaly": ["eshop", "prodejna"],
+  "poznamka": null
+}

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cz.school.productmerge.ProductMergeEndToEndTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.431 s -- in cz.school.productmerge.ProductMergeEndToEndTest

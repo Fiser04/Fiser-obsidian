@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report sloučení a exportu</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <h1 class="brand">
+            Report konfliktů, duplicit a původu dat
+            <small>Kontrola před a po exportu katalogu</small>
+        </h1>
+        <nav>
+            <a th:href="@{/}">Přehled produktů</a>
+            <a th:href="@{/report}" class="active">Report konfliktů a exportu</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="toolbar">
+        <a th:href="@{/}" class="btn">&larr; Zpět na seznam produktů</a>
+        <div class="actions">
+            <form th:action="@{/export}" method="post">
+                <button type="submit" class="btn btn-success">Spustit export JSON</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-label">Celkem produktů</div>
+            <div class="stat-value" th:text="${report.totalProducts()}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Exportovatelných</div>
+            <div class="stat-value ok" th:text="${report.exportableCount()}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Vyloučených z exportu</div>
+            <div class="stat-value err" th:text="${report.excludedCount()}">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Detekovaných duplicit</div>
+            <div class="stat-value warn" th:text="${#lists.size(report.duplicates())}">0</div>
+        </div>
+    </div>
+
+    <!-- Last export summary -->
+    <div th:if="${report.lastExportResult() != null}" class="alert alert-success">
+        <strong>Poslední export:</strong>
+        soubor <code th:text="${report.lastExportResult().outputPath()}">data/output/export.json</code> —
+        exportováno <strong th:text="${report.lastExportResult().exportedCount()}">0</strong> záznamů,
+        vyloučeno <strong th:text="${report.lastExportResult().excludedCount()}">0</strong> záznamů
+        (zpětná validace JSON a unikátnosti ID: <strong th:text="${report.lastExportResult().validated() ? 'OK' : 'CHYBA'}">OK</strong>).
+    </div>
+
+    <!-- Excluded records -->
+    <div class="card">
+        <h2>Záznamy vyloučené z exportu (s důvody)</h2>
+        <div th:if="${#maps.isEmpty(report.excludedRecords())}" class="null-val">
+            Žádné záznamy nejsou vyloučeny — celý katalog lze exportovat.
+        </div>
+        <div th:if="${!#maps.isEmpty(report.excludedRecords())}" class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID produktu</th>
+                    <th>Důvody vyloučení</th>
+                    <th>Akce</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="entry : ${report.excludedRecords()}" class="row-blocked">
+                    <td><strong th:text="${entry.key}">P001</strong></td>
+                    <td>
+                        <ul class="conflict-list" style="margin-top: 0;">
+                            <li th:each="reason : ${entry.value}" th:text="${reason}"></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <a th:href="@{/products/{id}/correct(id=${entry.key})}" class="btn btn-primary btn-sm">Vyřešit</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Duplicates -->
+    <div class="card">
+        <h2>Duplicity v rámci jednoho zdroje</h2>
+        <div th:if="${#lists.isEmpty(report.duplicates())}" class="null-val">
+            Nebyly zjištěny žádné duplicity.
+        </div>
+        <div th:if="${!#lists.isEmpty(report.duplicates())}" class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID produktu</th>
+                    <th>Zdroj</th>
+                    <th>Stav</th>
+                    <th>Soubory kandidátů</th>
+                    <th>Akce</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="p : ${report.duplicates()}">
+                    <td><strong th:text="${p.id}">P002</strong></td>
+                    <td>
+                        <span th:if="${p.warehouseDuplicate}" class="badge badge-neutral">SKLAD</span>
+                        <span th:if="${p.dispensaryDuplicate}" class="badge badge-neutral">VÝDEJNA</span>
+                    </td>
+                    <td>
+                        <span th:if="${p.hasUnresolvedDuplicate()}" class="badge badge-danger">Nevyřešeno</span>
+                        <span th:if="${!p.hasUnresolvedDuplicate()}" class="badge badge-ok">Vyřešeno obsluhou</span>
+                    </td>
+                    <td>
+                        <ul class="conflict-list" style="margin-top: 0;">
+                            <li th:each="rec : ${p.warehouseCandidates}" th:if="${p.warehouseDuplicate}">
+                                SKLAD: <code th:text="${rec.fileName()}"></code>
+                                (ID: <span th:text="${rec.payload().id}"></span>, ks: <span th:text="${rec.payload().warehouseStock}"></span>)
+                            </li>
+                            <li th:each="rec : ${p.dispensaryCandidates}" th:if="${p.dispensaryDuplicate}">
+                                VÝDEJNA: <code th:text="${rec.fileName()}"></code>
+                                (kód: <span th:text="${rec.payload().code}"></span>, ks: <span th:text="${rec.payload().stock}"></span>)
+                            </li>
+                        </ul>
+                    </td>
+                    <td>
+                        <a th:href="@{/products/{id}/correct(id=${p.id})}" class="btn btn-primary btn-sm">Rozhodnout</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Conflicts -->
+    <div class="card">
+        <h2>Všechny zaznamenané konflikty a upozornění</h2>
+        <div th:if="${#lists.isEmpty(report.productsWithConflicts())}" class="null-val">
+            Nebyly zjištěny žádné konflikty.
+        </div>
+        <div th:if="${!#lists.isEmpty(report.productsWithConflicts())}" class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID produktu</th>
+                    <th>Název</th>
+                    <th>Seznam konfliktů / řešení</th>
+                    <th>Akce</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="p : ${report.productsWithConflicts()}">
+                    <td><strong th:text="${p.id}">P001</strong></td>
+                    <td th:text="${p.name}">Myš Basic</td>
+                    <td>
+                        <ul class="conflict-list" style="margin-top: 0;">
+                            <li th:each="c : ${p.conflicts}" th:text="${c}"></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <a th:href="@{/products/{id}/correct(id=${p.id})}" class="btn btn-sm">Detail / Oprava</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Provenance summary -->
+    <div class="card">
+        <h2>Souhrn původu dat (Provenance)</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>Původ</th>
+                    <th class="num">Počet produktů – puvodCeny</th>
+                    <th class="num">Počet produktů – puvodZasoba</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="entry : ${report.priceProvenanceCounts()}">
+                    <td><code th:text="${entry.key}">SKLAD</code></td>
+                    <td class="num" th:text="${entry.value}">0</td>
+                    <td class="num" th:text="${report.stockProvenanceCounts().get(entry.key)}">0</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+</body>
+</html>

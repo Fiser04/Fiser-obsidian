@@ -1,0 +1,17 @@
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/ProductMergeApplication.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/config/DataProperties.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/controller/CatalogController.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/CanonicalProductExport.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/CorrectionRequest.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/DispensaryInput.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/ExportResult.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/LoadSummary.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/MergedProduct.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/Provenance.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/ReportSummary.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/SourceRecord.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/model/WarehouseInput.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/service/CatalogService.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/service/ExportService.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/service/InputLoaderService.java
+/home/fiser/Obsidian/Fiser-obsidian/3.1/Znacky/domUkol/product-merge/src/main/java/cz/school/productmerge/service/ProductMergeService.java

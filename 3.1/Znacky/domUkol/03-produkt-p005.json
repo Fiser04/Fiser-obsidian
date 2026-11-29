@@ -1,0 +1,12 @@
+{
+  "id": "P005",
+  "nazev": "Myš Compact",
+  "cena": {
+    "castka": 399,
+    "mena": "CZK"
+  },
+  "sklad_ks": 0,
+  "aktivni": false,
+  "kanaly": ["eshop"],
+  "poznamka": "Čeká na dodání"
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="'Oprava produktu ' + ${product.id}">Oprava produktu</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <h1 class="brand">
+            Oprava produktu <span th:text="${product.id}">P001</span>
+            <small>Rozhodnutí obsluhy o ceně, zásobách a duplicitách</small>
+        </h1>
+        <nav>
+            <a th:href="@{/}">Přehled produktů</a>
+            <a th:href="@{/report}">Report konfliktů a exportu</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div th:if="${errorMessage}" class="alert alert-danger" th:text="${errorMessage}"></div>
+
+    <div th:if="${!product.exportable}" class="alert alert-danger">
+        <strong>Záznam je aktuálně vyloučen z exportu z těchto důvodů:</strong>
+        <ul class="conflict-list">
+            <li th:each="r : ${product.exclusionReasons}" th:text="${r}"></li>
+        </ul>
+    </div>
+    <div th:if="${product.exportable}" class="alert alert-success">
+        Tento záznam splňuje všechna pravidla a je připraven k exportu. Můžete jej zde stále upravit.
+    </div>
+
+    <div class="source-grid">
+        <div class="card" style="margin-bottom: 0;">
+            <h2>Zdroj SKLAD</h2>
+            <div th:if="${#lists.isEmpty(product.warehouseCandidates)}" class="null-val">
+                Produkt se v datech SKLAD nevyskytuje (zásoba = null).
+            </div>
+            <div th:each="rec : ${product.warehouseCandidates}" style="margin-bottom: 0.6rem;">
+                <div><strong th:text="${rec.fileName()}">file.json</strong></div>
+                <div class="help-text">
+                    ID: <code th:text="${rec.payload().id}"></code>,
+                    Název: <span th:text="${rec.payload().name}"></span>,
+                    Cena: <span th:text="${rec.payload().priceAmount != null ? rec.payload().priceAmount.stripTrailingZeros().toPlainString() + ' ' + rec.payload().priceCurrency : 'null'}"></span>,
+                    Sklad: <span th:text="${rec.payload().warehouseStock != null ? rec.payload().warehouseStock + ' ks' : 'null'}"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 0;">
+            <h2>Zdroj VÝDEJNA</h2>
+            <div th:if="${#lists.isEmpty(product.dispensaryCandidates)}" class="null-val">
+                Produkt se v datech VÝDEJNA nevyskytuje (zásoba = null).
+            </div>
+            <div th:each="rec : ${product.dispensaryCandidates}" style="margin-bottom: 0.6rem;">
+                <div><strong th:text="${rec.fileName()}">file.json</strong></div>
+                <div class="help-text">
+                    Kód: <code th:text="${rec.payload().code}"></code>,
+                    Název: <span th:text="${rec.payload().name}"></span>,
+                    Cena: <span th:text="${rec.payload().priceCzk != null ? rec.payload().priceCzk.stripTrailingZeros().toPlainString() + ' CZK' : 'null'}"></span>,
+                    Výdejna: <span th:text="${rec.payload().stock != null ? rec.payload().stock + ' ks' : 'null'}"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form th:action="@{/products/{id}/correct(id=${product.id})}" th:object="${correctionForm}" method="post" class="card">
+        <h2>Formulář opravy</h2>
+
+        <!-- Duplicate selection: SKLAD -->
+        <div th:if="${product.warehouseDuplicate}" class="form-group">
+            <label>Řešení duplicity ve zdroji SKLAD (vyberte záznam k zachování):</label>
+            <div th:each="rec : ${product.warehouseCandidates}" class="radio-option">
+                <input type="radio"
+                       th:field="*{selectedWarehouseIndex}"
+                       th:value="${rec.index()}"
+                       th:id="'wCand_' + ${rec.index()}"
+                       required>
+                <label th:for="'wCand_' + ${rec.index()}" style="font-weight: 400; margin: 0;">
+                    <strong th:text="${rec.fileName()}"></strong> —
+                    ID: <code th:text="${rec.payload().id}"></code>,
+                    název: <span th:text="${rec.payload().name}"></span>,
+                    cena: <span th:text="${rec.payload().priceAmount}"></span> CZK,
+                    sklad_ks: <strong th:text="${rec.payload().warehouseStock}"></strong>
+                </label>
+            </div>
+        </div>
+
+        <!-- Duplicate selection: VYDEJNA -->
+        <div th:if="${product.dispensaryDuplicate}" class="form-group">
+            <label>Řešení duplicity ve zdroji VÝDEJNA (vyberte záznam k zachování):</label>
+            <div th:each="rec : ${product.dispensaryCandidates}" class="radio-option">
+                <input type="radio"
+                       th:field="*{selectedDispensaryIndex}"
+                       th:value="${rec.index()}"
+                       th:id="'dCand_' + ${rec.index()}"
+                       required>
+                <label th:for="'dCand_' + ${rec.index()}" style="font-weight: 400; margin: 0;">
+                    <strong th:text="${rec.fileName()}"></strong> —
+                    kód: <code th:text="${rec.payload().code}"></code>,
+                    název: <span th:text="${rec.payload().name}"></span>,
+                    cena_czk: <span th:text="${rec.payload().priceCzk}"></span> CZK,
+                    ks: <strong th:text="${rec.payload().stock}"></strong>
+                </label>
+            </div>
+        </div>
+
+        <!-- Name -->
+        <div class="form-group">
+            <label for="nameInput">Název produktu</label>
+            <input id="nameInput" type="text" th:field="*{name}" class="form-control">
+            <div th:if="${product.nameConflict}" class="help-text">
+                Zaznamenán konflikt názvů — SKLAD: <strong th:text="${product.warehouseName}"></strong> (předvybráno),
+                VÝDEJNA: <strong th:text="${product.dispensaryName}"></strong>.
+            </div>
+        </div>
+
+        <!-- Price: conflict mode -->
+        <div th:if="${product.priceConflict}" class="form-group">
+            <label>Řešení cenového konfliktu (CZK):</label>
+            <div class="radio-option">
+                <input type="radio" id="priceSklad" th:field="*{priceChoice}" value="SKLAD">
+                <label for="priceSklad" style="font-weight: 400; margin: 0;">
+                    Použít cenu ze <strong>SKLADU</strong>:
+                    <strong th:text="${product.warehousePrice.stripTrailingZeros().toPlainString()} + ' CZK'">199 CZK</strong>
+                    (předvybráno dle pravidel)
+                </label>
+            </div>
+            <div class="radio-option">
+                <input type="radio" id="priceVydejna" th:field="*{priceChoice}" value="VYDEJNA">
+                <label for="priceVydejna" style="font-weight: 400; margin: 0;">
+                    Použít cenu z <strong>VÝDEJNY</strong>:
+                    <strong th:text="${product.dispensaryPrice.stripTrailingZeros().toPlainString()} + ' CZK'">219 CZK</strong>
+                </label>
+            </div>
+            <div class="radio-option">
+                <input type="radio" id="priceCustom" th:field="*{priceChoice}" value="CUSTOM">
+                <div style="flex: 1;">
+                    <label for="priceCustom" style="font-weight: 400; margin-bottom: 0.3rem;">Zadat vlastní cenu (CZK):</label>
+                    <input type="number" step="0.01" min="0" th:field="*{customPrice}" class="form-control" placeholder="např. 209">
+                </div>
+            </div>
+        </div>
+
+        <!-- Price: normal mode -->
+        <div th:if="${!product.priceConflict}" class="form-group">
+            <input type="hidden" th:field="*{priceChoice}" value="DIRECT">
+            <label for="directPrice">Cena (CZK)</label>
+            <input id="directPrice" type="number" step="0.01" min="0" th:field="*{directPrice}" class="form-control">
+            <div class="help-text">
+                Aktuální původ ceny: <code th:text="${product.priceProvenance}">SKLAD</code>.
+            </div>
+        </div>
+
+        <!-- Stocks -->
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="warehouseStock">Zásoba SKLAD (ks)</label>
+                <input id="warehouseStock" type="number" step="1" th:field="*{warehouseStock}"
+                       class="form-control"
+                       th:classappend="${product.hasNegativeWarehouseStock()} ? 'is-invalid' : ''"
+                       placeholder="Prázdné = null (neznámá)">
+                <div th:if="${product.hasNegativeWarehouseStock()}" class="help-text" style="color: var(--danger-text);">
+                    Záporná hodnota je chyba — zadejte nezáporné celé číslo (nebo nechte prázdné pro null).
+                </div>
+                <div th:if="${product.hasUnresolvedWarehouseDuplicate()}" class="help-text">
+                    Při výběru duplicity ponechte prázdné pro převzetí hodnoty z vybraného záznamu, nebo zadejte ruční opravu.
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="dispensaryStock">Zásoba VÝDEJNA (ks)</label>
+                <input id="dispensaryStock" type="number" step="1" th:field="*{dispensaryStock}"
+                       class="form-control"
+                       th:classappend="${product.hasNegativeDispensaryStock()} ? 'is-invalid' : ''"
+                       placeholder="Prázdné = null (neznámá)">
+                <div th:if="${product.hasNegativeDispensaryStock()}" class="help-text" style="color: var(--danger-text);">
+                    Záporná hodnota je chyba — zadejte nezáporné celé číslo (nebo nechte prázdné pro null).
+                </div>
+                <div th:if="${product.hasUnresolvedDispensaryDuplicate()}" class="help-text">
+                    Při výběru duplicity ponechte prázdné pro převzetí hodnoty z vybraného záznamu, nebo zadejte ruční opravu.
+                </div>
+            </div>
+        </div>
+
+        <div class="help-text" style="margin-bottom: 1rem;">
+            Aktuální vypočtená celková zásoba:
+            <strong th:text="${product.totalStock != null ? product.totalStock + ' ks' : 'null (vyžaduje obě známé nezáporné zásoby)'}"></strong>
+            | Aktuální původ zásoby: <code th:text="${product.stockProvenance}">SKLAD</code>
+        </div>
+
+        <div class="actions">
+            <button type="submit" class="btn btn-primary">Uložit opravu a přepočítat</button>
+            <a th:href="@{/}" class="btn">Zpět na seznam</a>
+        </div>
+    </form>
+</main>
+</body>
+</html>
